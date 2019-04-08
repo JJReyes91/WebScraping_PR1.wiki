@@ -11,4 +11,4 @@ Para el desarrollo de la práctica el grupo se compone únicamente por el alumno
 2. **PRAC1.pdf**: Desarrollo de la práctica en formato PDF.  
 3. **Code.py**: Código *Python* para la captura de datos.
 4. **output.csv**: Archivo **_.csv_** con los datos capturados.
-5. **con impuestos.jpg**: Imágen **.jpg** con gráfico de líneas resultado del análisis.
+5. **Gráfico resultado.png**: Imágen **.png** con gráfico de líneas de los resultado del análisis.
