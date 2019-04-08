@@ -7,8 +7,8 @@
 Para el desarrollo de la práctica el grupo se compone únicamente por el alumno **Javier Jiménez Reyes**. Esto se debe a incompatibilidades de horarios con el resto de alumnos de la asignatura, motivo por el que se solicita y acuerda con el tutor de la asignatura poder realizar la práctica de forma individual.
 
 ## Descripción de los ficheros
-1. PRAC1.md: Desarrollo de la práctica.
-2. PRAC1.pdf: Desarrollo de la práctica en formato PDF.  
-3. Code.py: Código *Python* para la captura de datos.
-4. output.csv: Archivo **_.csv_** con los datos capturados.
-5. con impuestos.jpg: Imágen **.jpg** con gráfico de líneas resultado del análisis.
+1. **PRAC1.md**: Desarrollo de la práctica.
+2. **PRAC1.pdf**: Desarrollo de la práctica en formato PDF.  
+3. **Code.py**: Código *Python* para la captura de datos.
+4. **output.csv**: Archivo **_.csv_** con los datos capturados.
+5. **con impuestos.jpg**: Imágen **.jpg** con gráfico de líneas resultado del análisis.
