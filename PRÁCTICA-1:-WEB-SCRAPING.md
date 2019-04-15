@@ -11,4 +11,4 @@ Para el desarrollo de la práctica el grupo se compone únicamente por el alumno
 2. [**PRAC1.pdf**](https://github.com/JJReyes91/WebScraping_PR1/blob/master/PRAC1.pdf): Desarrollo de la práctica en formato PDF.  
 3. [**Code.py**](https://github.com/JJReyes91/WebScraping_PR1/blob/master/Code.py): Código *Python* para la captura de datos.
 4. [**output.csv**](https://github.com/JJReyes91/WebScraping_PR1/blob/master/output.csv): Archivo **_.csv_** con los datos capturados.
-5. [**Gráfico resultado.png**](https://github.com/JJReyes91/WebScraping_PR1/blob/master/Gr%C3%A1fico%20resultado.png): Imágen **.png** con gráfico de líneas de los resultado del análisis.
+5. [**Gráfico resultado.png**](https://github.com/JJReyes91/WebScraping_PR1/blob/master/Gr%C3%A1fico%20resultado.png): Imagen **.png** con gráfico de líneas de los resultado del análisis.
