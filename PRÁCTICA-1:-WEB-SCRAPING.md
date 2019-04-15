@@ -1,5 +1,5 @@
 # PRECIOS DE LOS DERIVADORS DEL PETRÓLEO EN ESPAÑA 
-**Asígnatura**: Tipología y ciclo de vida de los datos.  
+**Asignatura**: Tipología y ciclo de vida de los datos.  
 **Máster**: Data Science (UOC)  
 **Alumno**: Javier Jiménez Reyes  
 
